@@ -1,0 +1,17 @@
+{
+ "name": "pt4s_occupancy_mae",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "linear probe point mIoU (background, vehicle, pedestrian, cyclist)",
+ "value": 0.3047,
+ "chance": 0.2745,
+ "first10_loss": 0.20682,
+ "last10_loss": 0.11354,
+ "gpu_h": 0.368,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 12:46",
+ "notes": "Occupancy-MAE (Min et al. 2023): range-aware random masking (90 / 70 / 50 % at 0-20 / 20-35 / > 35 m), 3D occupancy prediction with a balanced binary loss; class IoU [0.941, 0.196, 0.082, 0.0]; 12000 steps, batch 8, 3000 scans; peak VRAM 4.0 GiB; seed 777"
+}
